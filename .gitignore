@@ -1,0 +1,27 @@
+﻿# Windows 系统文件
+Thumbs.db
+Desktop.ini
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+
+# Python 相关
+__pycache__/
+*.pyc
+
+# Node.js 相关
+node_modules/
+
+# IDE 配置
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln
+
+# 编译生成文件
+bin/
+obj/
+dist/
